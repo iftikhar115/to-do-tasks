@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="4c2a54fc-eb76-4887-a47d-3b1e5b346dad.jpg" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- ✅ Logo top par alag container mein -->
+    <div class="logo-container">
+        <img src="4c2a54fc-eb76-4887-a47d-3b1e5b346dad.jpg" alt="To-Do List Logo" class="logo">
+    </div>
+
+    <!-- ✅ Main container -->
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-tasks"></i> My To-Do List</h1>
+            <p>Add your daily tasks here and manage them easily</p>
+        </div>
+
+        <div class="input-section">
+            <div class="input-box">
+                <input type="text" id="heretask" placeholder="Add your task here">
+                <button id="addtask">
+                    <i class="fas fa-plus"></i> Add Task
+                </button>
+            </div>
+            <div class="stats">
+                <span id="totalTasks">Total Tasks: 0</span>
+                <span id="completedTasks">Completed Tasks: 0</span>
+            </div>
+        </div>
+
+        <div class="task-section">
+            <h3>Your Tasks:</h3>
+            <ul id="list">
+                <!-- Tasks will appear here -->
+            </ul>
+            <div id="emptyMessage" class="empty-message">
+                <i class="fas fa-clipboard-list"></i>
+                <p>No tasks added yet. Add your first task above!</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <button id="clearAll" class="clear-btn">
+                <i class="fas fa-trash"></i> Clear All Tasks
+            </button>
+        </div>
+    </div>
+
+    <script src="todo.js"></script>
+</body>
+
+</html>
